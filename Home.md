@@ -1,3 +1,3 @@
 Welcome to the wiki-lfa wiki!
 
-[Estrela Vermelha](./estrela)
+[Estrela Vermelha](./estrela-vermelha.md)
