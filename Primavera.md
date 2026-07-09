@@ -1,4 +1,5 @@
 Primavera F.C
+
 Nasce uma flor. Um novo time de futebol surge no coração curitibano.
 
 Formado na união amistosa entre trabalhadores de esquerda, o PRIMAVERA tem como princípio a crença de que o futebol, além de esporte e lazer, é uma arte popular. Porque o artista não é um tipo especial de pessoa, mas toda pessoa é um tipo especial de artista. Cada jogo de futebol, na rua ou nas grandes arenas, é uma performance e um rito.
