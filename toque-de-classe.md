@@ -1,3 +1,7 @@
+
+<img width="150" height="150" alt="toque" src="https://github.com/user-attachments/assets/db16458c-7d04-44ba-9ea5-b4196c25f518" />
+
+
 *TOQUE DE CLASSE - ASSOCIAÇÃO DESPORTIVA*
 
 No chão da fábrica, nas linhas de produção, nos escritórios e nas ruas, o trabalho não é apenas um meio de sobrevivência, mas um reflexo das possibilidades que nos são dadas e da luta por aquilo que ainda podemos conquistar.
