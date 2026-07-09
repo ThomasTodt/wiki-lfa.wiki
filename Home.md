@@ -14,7 +14,7 @@ The **Liga de Futebol Antifascista** is an independent football league built on 
 
 ### Membros Ativos
 * [Estrela Vermelha](./estrela-vermelha)
-* [Active Team 2](./active-team-2)
+* [Liverpanças](./active-team-2)
 * [Active Team 3](./active-team-3)
 
 ### Membros Anteriores
