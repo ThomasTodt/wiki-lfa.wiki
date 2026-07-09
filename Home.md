@@ -46,8 +46,6 @@ The **Liga de Futebol Antifascista** is an independent football league built on 
 * [Delas](./delas)
 * [Bolchesitio](./bolchesitio)
 * [Matsubara](./matsubara)
-* [Delas](./delas)
-* [Delas](./delas)
 
 ---
 
