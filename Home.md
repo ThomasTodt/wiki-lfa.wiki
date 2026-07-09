@@ -57,7 +57,7 @@ Every season, teams compete across various prestigious cups and tournaments. Sel
 
 * [Taça Cecília](./taca-cecilia)
 * [Copa Eric Cantona](./copa-eric-cantona)
-* [Wladimir Rodrigues](./wladimir-rodrigues)
+* [Taça Wladimir Rodrigues](./wladimir-rodrigues)
 * [Copa Carlos Caszely](./copa-carlos-caszely)
 * [Copa Foice](./copa-foice)
 * [Taça Sissi](./taca-sissi)
