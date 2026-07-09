@@ -1,0 +1,9 @@
+*TOQUE DE CLASSE - ASSOCIAÇÃO DESPORTIVA*
+
+No chão da fábrica, nas linhas de produção, nos escritórios e nas ruas, o trabalho não é apenas um meio de sobrevivência, mas um reflexo das possibilidades que nos são dadas e da luta por aquilo que ainda podemos conquistar.
+O Toque de Classe nasce dessa consciência. Fundado em agosto de 2024, nosso time representa a força e a união dos trabalhadores que movem a indústria e constroem o desenvolvimento do Paraná. Somos proletários que carregam o estado nas costas, dentro e fora de campo, enfrentando desafios com a mesma disciplina e garra que aplicamos no dia a dia.
+Sabemos que não basta ter escolhas, é preciso questionar quais são essas opções e por que elas existem. Como disse Herbert Marcuse:
+
+_"A possibilidade de escolha do indivíduo não é o fator decisivo na determinação do seu grau de liberdade, mas sim o que pode ser escolhido e o que é escolhido pelo indivíduo."_
+
+No campo e na vida, não aceitamos as regras impostas sem reflexão. Não jogamos apenas para competir, jogamos para transformar.
