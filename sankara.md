@@ -1,3 +1,7 @@
+
+<img width="150" height="150" alt="sankara" src="https://github.com/user-attachments/assets/96975c32-0407-4e86-b10e-6ed19793a275" />
+
+
 Unidos pela boleiragem e pelo ideário socialista, o Sankara é uma das novidades da Liga Antifascista 2022. Fundado há menos de um mês, o time é formado por uma galera politizada, “terrabolista” e boa de resenha.
 
 O nome é uma justa homenagem ao revolucionário marxista que foi fundamental para a libertação de Burkina Faso da colonização francesa (quando o país ainda se chamava República do Alto Volta). Thomas Sankara foi o primeiro presidente (1983) e liderou a Revolução Democrática e Popular, cujas metas eram erradicar a corrupção, impedir a degradação ambiental, empoderar as mulheres e garantir o acesso de seu povo à educação e à saúde públicas.
