@@ -32,11 +32,22 @@ The **Liga de Futebol Antifascista** is an independent football league built on 
 * [América de Calo](./america-de-calo)
 * [Guairacá](./guairaca)
 * [Primavera](./primavera)
-* [](./active-team-3)
+* [9-Dedos](./9-dedos)
 
 ### Membros Anteriores
 * [Teto Preto](./teto-preto)
-* [Former Team 2](./former-team-2)
+* [Resistência Alviverde](./resistencia-alviverde)
+* [Pé de Pano](./pe-de-pano)
+* [IV:XX de Novembro](./iv-xx-de-novembro)
+* [Faixa Preta](./faixa-preta)
+* [Ginga](./ginga)
+* [São Bento](./sao-bento)
+* [Matriarcado](./matriarcado)
+* [Delas](./delas)
+* [Bolchesitio](./bolchesitio)
+* [Matsubara](./matsubara)
+* [Delas](./delas)
+* [Delas](./delas)
 
 ---
 
