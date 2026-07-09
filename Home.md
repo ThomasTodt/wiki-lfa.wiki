@@ -14,11 +14,28 @@ The **Liga de Futebol Antifascista** is an independent football league built on 
 
 ### Membros Ativos
 * [Estrela Vermelha](./estrela-vermelha)
-* [Liverpanças](./active-team-2)
-* [Active Team 3](./active-team-3)
+* [Liverpanças](./liverpancas)
+* [Brigada Lupicínia](./brigada-lupicinia)
+* [Toque de Classe](./toque-de-classe)
+* [Caos da Villa](./caos-da-villa)
+* [Baianos de Mauá](./baianos-de-maua)
+* [Linha Esquerda](./linha-esquerda)
+* [Deportivo Oriental](./deportivo-oriental)
+* [Zapatista](./zapatista)
+* [Sankara](./sankara)
+* [Azulão](./azulão)
+* [Imperial](./imperial)
+* [Paulo Freire](./paulo-freire)
+* [Aqui Estamos](./aqui-estamos)
+* [Umbabarauma](./umbabarauma)
+* [Locomotiva Makhnovista](./locomotiva-makhnovista)
+* [América de Calo](./america-de-calo)
+* [Guairacá](./guairaca)
+* [Primavera](./primavera)
+* [](./active-team-3)
 
 ### Membros Anteriores
-* [Former Team 1](./former-team-1)
+* [Teto Preto](./teto-preto)
 * [Former Team 2](./former-team-2)
 
 ---
