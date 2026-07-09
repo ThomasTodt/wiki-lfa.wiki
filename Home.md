@@ -5,8 +5,10 @@ Welcome to the official wiki of the **Liga de Futebol Antifascista (LFA)**. This
 ---
 
 ## Overview
+<img width="150" height="150" alt="lfa" src="https://github.com/user-attachments/assets/35204e0a-e169-4491-8d65-efb936430ce3" />
 
-![LFA Logo](https://github.com/YOUR_USERNAME/YOUR_REPO/wiki/images/logo.png)
+
+![LFA Logo](https://github.com/user-attachments/assets/35204e0a-e169-4491-8d65-efb936430ce3)
 
 The **Liga de Futebol Antifascista** is an independent football league built on solidarity, anti-fascist principles, and community integration. 
 
