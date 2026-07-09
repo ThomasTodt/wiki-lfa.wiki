@@ -1,0 +1,1 @@
+A Taça Cecília é um campeonato de duas fases, e representa a primeira divisão da [LFA](./lfa)
