@@ -1,3 +1,7 @@
+
+<img width="150" height="150" alt="brigada" src="https://github.com/user-attachments/assets/199db5a5-ca29-44fc-84bb-8dfd70c040ef" />
+
+
 Brigada Lupicínia F.C.
 
 Inspirados por música, somos levados pela melancolia e cantos do cotidiano do samba-canção de Lupicínio Rodrigues, somados ao fervor do punk rock, misturamos com a intensidade do amor pelo futebol.
